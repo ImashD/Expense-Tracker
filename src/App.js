@@ -76,7 +76,7 @@ function App() {
       />
 
       <h2>
-        Total: Rs.
+        Total Expense: Rs.
         {filteredExpenses
           .reduce((acc, e) => acc + parseFloat(e.amount), 0)
           .toFixed(2)}
